@@ -1,0 +1,8 @@
+# USBTMC USBCDC Bridge: enable TinyUSB's PL2303 CDC-host driver.
+# Copy this file next to platform.txt in the arduino-pico core folder:
+#   ...\Arduino15\packages\rp2040\hardware\rp2040\<version>\
+# then restart the Arduino IDE. It applies to all sketches built
+# with this core (harmless for others: it only compiles in an extra
+# USB host serial driver).
+compiler.c.extra_flags=-DCFG_TUH_CDC_PL2303=1
+compiler.cpp.extra_flags=-DCFG_TUH_CDC_PL2303=1
